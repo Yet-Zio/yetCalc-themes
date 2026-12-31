@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Catppuccin Mocha. Copyright notice and MIT license: licenses/catppuccin.txt in this repository
+  "name": "Catppuccin Mocha",
+  "author": "Catppuccin (adapted for yetCalc)",
+  "contact": "https://catppuccin.com",
+  "description": "Soft pastels on a dark base",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#1E1E2E",
+  "keypad": "#181825",
+  "box": "#313244",
+  "pressed": "#45475A",
+  "text": "#CDD6F4",
+  "secondaryText": "#BAC2DE",
+  "accent": "#CBA6F7",
+  "clear": "#FAB387",
+  "equals": "#A6E3A1",
+  "equalsText": "#11111B"
+}

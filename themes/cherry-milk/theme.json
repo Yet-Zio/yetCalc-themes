@@ -1,0 +1,18 @@
+{
+  "name": "Cherry Milk",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Soft pink with cherry red",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#FFF7F8",
+  "keypad": "#FCE6EA",
+  "box": "#F9E9EC",
+  "pressed": "#F2CBD3",
+  "text": "#2C1318",
+  "secondaryText": "#6E4A52",
+  "accent": "#8E2440",
+  "clear": "#6A4A00",
+  "equals": "#A62B4B",
+  "equalsText": "#FFFFFF"
+}

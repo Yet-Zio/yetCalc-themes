@@ -1,0 +1,19 @@
+{
+  // Uses the colors of One Dark. Copyright notice and MIT license: licenses/onedark.txt in this repository
+  "name": "One Dark",
+  "author": "GitHub Inc. (Atom) (adapted for yetCalc)",
+  "contact": "https://github.com/atom/one-dark-syntax",
+  "description": "The dark colors of the Atom editor",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#282C34",
+  "keypad": "#21252B",
+  "box": "#31363F",
+  "pressed": "#3A3F4B",
+  "text": "#E6E9EF",
+  "secondaryText": "#ABB2BF",
+  "accent": "#61AFEF",
+  "clear": "#E5C07B",
+  "equals": "#98C379",
+  "equalsText": "#21252B"
+}

@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Tokyo Night. Copyright notice and MIT license: licenses/tokyo.txt in this repository
+  "name": "Tokyo Night",
+  "author": "Enkia (adapted for yetCalc)",
+  "contact": "https://github.com/tokyo-night/tokyo-night-vscode-theme",
+  "description": "Neon lights on deep blue",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#1A1B26",
+  "keypad": "#16161E",
+  "box": "#20222C",
+  "pressed": "#2B2E40",
+  "text": "#C0CAF5",
+  "secondaryText": "#A9B1D6",
+  "accent": "#7AA2F7",
+  "clear": "#F7768E",
+  "equals": "#BB9AF7",
+  "equalsText": "#16161E"
+}

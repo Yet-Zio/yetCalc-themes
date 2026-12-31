@@ -1,0 +1,18 @@
+{
+  "name": "Lemon Soda",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Yellow and fresh",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#FFFDF0",
+  "keypad": "#FFF6C7",
+  "box": "#FAF3D0",
+  "pressed": "#EFE09A",
+  "text": "#26220E",
+  "secondaryText": "#655D35",
+  "accent": "#5E5204",
+  "clear": "#A33B1F",
+  "equals": "#6C5F05",
+  "equalsText": "#FFFFFF"
+}

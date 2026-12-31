@@ -1,0 +1,2 @@
+# The app compares files with the hash in index.json, so their line ends must not change
+* text=auto eol=lf

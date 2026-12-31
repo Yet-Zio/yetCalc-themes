@@ -1,0 +1,18 @@
+{
+  "name": "Plum Velvet",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Dark plum with rose",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#1A101C",
+  "keypad": "#26172A",
+  "box": "#33213A",
+  "pressed": "#4B3055",
+  "text": "#F3E8F5",
+  "secondaryText": "#BCA6C2",
+  "accent": "#E5A3C6",
+  "clear": "#F0C48A",
+  "equals": "#96447A",
+  "equalsText": "#FFFFFF"
+}

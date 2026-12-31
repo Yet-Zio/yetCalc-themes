@@ -1,0 +1,18 @@
+{
+  "name": "Dune Walk",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Sand, clay and evening sky",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#F8F0E5",
+  "keypad": "#EFDFCB",
+  "box": "#EFE2D1",
+  "pressed": "#DEC7AA",
+  "text": "#2B2118",
+  "secondaryText": "#604F3E",
+  "accent": "#7A4522",
+  "clear": "#2D586D",
+  "equals": "#8A4B22",
+  "equalsText": "#FFFFFF"
+}

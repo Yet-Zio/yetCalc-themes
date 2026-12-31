@@ -1,0 +1,18 @@
+{
+  "name": "Aubergine & Orange",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Deep purple with a bright orange",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#2B0F22",
+  "keypad": "#35152B",
+  "box": "#421D36",
+  "pressed": "#5A2C4B",
+  "text": "#F7EEF3",
+  "secondaryText": "#D0B3C5",
+  "accent": "#F2935F",
+  "clear": "#F0C05A",
+  "equals": "#E35A1C",
+  "equalsText": "#1A0813"
+}

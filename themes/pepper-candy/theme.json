@@ -1,0 +1,18 @@
+{
+  "name": "Pepper Candy",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Raspberry, lime and lemon on warm charcoal",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#24231F",
+  "keypad": "#2C2B26",
+  "box": "#35342E",
+  "pressed": "#403E36",
+  "text": "#F6F4EA",
+  "secondaryText": "#BDB9A6",
+  "accent": "#B5DD4A",
+  "clear": "#FF8FB0",
+  "equals": "#F2D35C",
+  "equalsText": "#24231F"
+}

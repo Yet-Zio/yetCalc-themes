@@ -1,0 +1,18 @@
+{
+  "name": "Moss Garden",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Quiet greens for dark rooms",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#121710",
+  "keypad": "#1A2217",
+  "box": "#253021",
+  "pressed": "#37482F",
+  "text": "#E7EDE0",
+  "secondaryText": "#AAB79D",
+  "accent": "#B5CF8A",
+  "clear": "#E0C27A",
+  "equals": "#55763A",
+  "equalsText": "#FFFFFF"
+}

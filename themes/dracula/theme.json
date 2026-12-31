@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Dracula. Copyright notice and MIT license: licenses/dracula.txt in this repository
+  "name": "Dracula",
+  "author": "Dracula Theme (adapted for yetCalc)",
+  "contact": "https://draculatheme.com",
+  "description": "Dark with purple, pink and green",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#282A36",
+  "keypad": "#21222C",
+  "box": "#343746",
+  "pressed": "#3D4053",
+  "text": "#F8F8F2",
+  "secondaryText": "#BFC3D9",
+  "accent": "#BD93F9",
+  "clear": "#FFB86C",
+  "equals": "#50FA7B",
+  "equalsText": "#282A36"
+}

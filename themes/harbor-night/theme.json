@@ -1,0 +1,18 @@
+{
+  "name": "Harbor Night",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Deep blue water with warm lamps",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#0D1520",
+  "keypad": "#13202F",
+  "box": "#1B2B3D",
+  "pressed": "#2A4057",
+  "text": "#E6EDF5",
+  "secondaryText": "#9DB0C4",
+  "accent": "#F2B66D",
+  "clear": "#7FC8D9",
+  "equals": "#A8601F",
+  "equalsText": "#FFFFFF"
+}

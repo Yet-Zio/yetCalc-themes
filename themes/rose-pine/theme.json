@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Rosé Pine. Copyright notice and MIT license: licenses/rosepine.txt in this repository
+  "name": "Rosé Pine",
+  "author": "Rosé Pine (adapted for yetCalc)",
+  "contact": "https://rosepinetheme.com",
+  "description": "Muted rose, gold and pine",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#191724",
+  "keypad": "#1F1D2E",
+  "box": "#26233A",
+  "pressed": "#403D52",
+  "text": "#E0DEF4",
+  "secondaryText": "#B3AFC9",
+  "accent": "#C4A7E7",
+  "clear": "#F6C177",
+  "equals": "#EBBCBA",
+  "equalsText": "#191724"
+}

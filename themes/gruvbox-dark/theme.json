@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Gruvbox Dark. Copyright notice and MIT license: licenses/gruvbox.txt in this repository
+  "name": "Gruvbox Dark",
+  "author": "morhetz (adapted for yetCalc)",
+  "contact": "https://github.com/morhetz/gruvbox",
+  "description": "Retro browns with warm colors",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#282828",
+  "keypad": "#32302F",
+  "box": "#3C3836",
+  "pressed": "#45403D",
+  "text": "#EBDBB2",
+  "secondaryText": "#BDAE93",
+  "accent": "#FABD2F",
+  "clear": "#FE8019",
+  "equals": "#B8BB26",
+  "equalsText": "#282828"
+}

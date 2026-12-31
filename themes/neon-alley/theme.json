@@ -1,0 +1,18 @@
+{
+  "name": "Neon Alley",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "Bright signs after midnight",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#08080F",
+  "keypad": "#11111F",
+  "box": "#1C1C2E",
+  "pressed": "#2F2F4D",
+  "text": "#F2F2FF",
+  "secondaryText": "#A9A9CC",
+  "accent": "#63E6E2",
+  "clear": "#FF7DB8",
+  "equals": "#B0247C",
+  "equalsText": "#FFFFFF"
+}

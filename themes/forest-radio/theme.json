@@ -1,0 +1,18 @@
+{
+  "name": "Forest Radio",
+  "author": "yetCalc",
+  "contact": "https://github.com/Yet-Zio/yetCalc",
+  "description": "The green display of an old receiver",
+  "license": "CC0-1.0",
+  "version": "1.0",
+  "background": "#060B07",
+  "keypad": "#0C150E",
+  "box": "#142017",
+  "pressed": "#213826",
+  "text": "#C9F7D0",
+  "secondaryText": "#7DB387",
+  "accent": "#7FE08C",
+  "clear": "#E6C65C",
+  "equals": "#1F7A34",
+  "equalsText": "#FFFFFF"
+}

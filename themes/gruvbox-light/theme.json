@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Gruvbox Light. Copyright notice and MIT license: licenses/gruvbox.txt in this repository
+  "name": "Gruvbox Light",
+  "author": "morhetz (adapted for yetCalc)",
+  "contact": "https://github.com/morhetz/gruvbox",
+  "description": "Retro cream with warm colors",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#FBF1C7",
+  "keypad": "#F2E5BC",
+  "box": "#EBDBB2",
+  "pressed": "#DDCFA9",
+  "text": "#282828",
+  "secondaryText": "#504945",
+  "accent": "#076678",
+  "clear": "#9D0006",
+  "equals": "#AF3A03",
+  "equalsText": "#FBF1C7"
+}

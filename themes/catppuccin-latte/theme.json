@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Catppuccin Latte. Copyright notice and MIT license: licenses/catppuccin.txt in this repository
+  "name": "Catppuccin Latte",
+  "author": "Catppuccin (adapted for yetCalc)",
+  "contact": "https://catppuccin.com",
+  "description": "Soft pastels on a light base",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#EFF1F5",
+  "keypad": "#E6E9EF",
+  "box": "#E6E9EF",
+  "pressed": "#DCE0E8",
+  "text": "#4C4F69",
+  "secondaryText": "#5C5F77",
+  "accent": "#8839EF",
+  "clear": "#D20F39",
+  "equals": "#1E66F5",
+  "equalsText": "#EFF1F5"
+}

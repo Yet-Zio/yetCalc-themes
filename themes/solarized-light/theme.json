@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Solarized Light. Copyright notice and MIT license: licenses/solarized.txt in this repository
+  "name": "Solarized Light",
+  "author": "Ethan Schoonover (adapted for yetCalc)",
+  "contact": "https://ethanschoonover.com/solarized/",
+  "description": "The classic warm paper palette",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#FDF6E3",
+  "keypad": "#EEE8D5",
+  "box": "#EEE8D5",
+  "pressed": "#E6DFCA",
+  "text": "#073642",
+  "secondaryText": "#586E75",
+  "accent": "#268BD2",
+  "clear": "#DC322F",
+  "equals": "#268BD2",
+  "equalsText": "#002B36"
+}

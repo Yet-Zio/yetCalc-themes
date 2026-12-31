@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Nord. Copyright notice and MIT license: licenses/nord.txt in this repository
+  "name": "Nord",
+  "author": "Sven Greb (adapted for yetCalc)",
+  "contact": "https://www.nordtheme.com",
+  "description": "Arctic blues",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#2E3440",
+  "keypad": "#3B4252",
+  "box": "#3B4252",
+  "pressed": "#434C5E",
+  "text": "#ECEFF4",
+  "secondaryText": "#D8DEE9",
+  "accent": "#88C0D0",
+  "clear": "#EBCB8B",
+  "equals": "#A3BE8C",
+  "equalsText": "#2E3440"
+}

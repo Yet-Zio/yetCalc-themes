@@ -1,0 +1,19 @@
+{
+  // Uses the colors of Solarized Dark. Copyright notice and MIT license: licenses/solarized.txt in this repository
+  "name": "Solarized Dark",
+  "author": "Ethan Schoonover (adapted for yetCalc)",
+  "contact": "https://ethanschoonover.com/solarized/",
+  "description": "The classic blue-green palette with low contrast",
+  "license": "MIT",
+  "version": "1.0",
+  "background": "#002B36",
+  "keypad": "#073642",
+  "box": "#073642",
+  "pressed": "#083D4A",
+  "text": "#EEE8D5",
+  "secondaryText": "#93A1A1",
+  "accent": "#2AA198",
+  "clear": "#B58900",
+  "equals": "#268BD2",
+  "equalsText": "#002B36"
+}
