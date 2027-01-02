@@ -1,127 +1,127 @@
 {
   "aubergine-orange": {
-    "last": 3,
+    "last": 7,
     "sha256": "38e962ae6325f32d136cffc29151c3e949aa37783da7a7ab2719bade37724a4c",
-    "total": 3
+    "total": 7
   },
   "catppuccin-latte": {
-    "last": 3,
+    "last": 4,
     "sha256": "6363a3db5207cfa383fd7378195f09fd9ac5503c37242018ada6f24ab9bfb23e",
-    "total": 3
+    "total": 4
   },
   "catppuccin-mocha": {
-    "last": 4,
+    "last": 12,
     "sha256": "89f763457a7046dc89eb33142b0e574610c72ce9c5d5e3e4f9fd911a9a2f8779",
-    "total": 4
+    "total": 12
   },
   "cherry-milk": {
-    "last": 4,
+    "last": 5,
     "sha256": "6883ed144674ee97367ef8ca2a3206e342a94e6a23ca92d2efa46f6ef733acbd",
-    "total": 4
+    "total": 5
   },
   "copper-wire": {
-    "last": 2,
+    "last": 5,
     "sha256": "d7757a277f0e59b602c22591486301eee4edb3c176510643ffa5e86b25a39cf0",
-    "total": 2
+    "total": 5
   },
   "dracula": {
-    "last": 3,
+    "last": 5,
     "sha256": "f958025ede7b2ad944595e79c596542ce07291be42cff3a97b47d0655bd3dc64",
-    "total": 3
+    "total": 5
   },
   "dune": {
-    "last": 1,
+    "last": 2,
     "sha256": "f7895e6314296c1ac8fade29a219e9cb55f4a44b7389d9d4653f3a2c951b9b19",
-    "total": 1
+    "total": 2
   },
   "forest-radio": {
-    "last": 2,
+    "last": 6,
     "sha256": "308859f36ac35625f5cf6a17c3998136dd9573c42410b70821dcad5247fc3e91",
-    "total": 2
+    "total": 6
   },
   "glacier": {
-    "last": 2,
+    "last": 4,
     "sha256": "fd1cbf65919e9bbac898c79dc7d4277170e6a668afb947c43f8042cf451f0884",
-    "total": 2
+    "total": 4
   },
   "gruvbox-dark": {
-    "last": 2,
+    "last": 3,
     "sha256": "bb6c661778047cdace51195f7878dd99ea775a74f30a8d0810bb092b3811160a",
-    "total": 2
+    "total": 3
   },
   "gruvbox-light": {
-    "last": 1,
+    "last": 2,
     "sha256": "390bfde7c54838e7c0835f5c2b4453e151f60878570620e1bffb24ccf47ccee4",
-    "total": 1
+    "total": 2
   },
   "harbor-night": {
-    "last": 3,
+    "last": 6,
     "sha256": "482fe600fa15670ecfeb870effc7312100f3fd1005cfb94ae04a471bf2d5f1ad",
-    "total": 3
+    "total": 6
   },
   "lemon-soda": {
-    "last": 1,
+    "last": 2,
     "sha256": "f13c3542ea4f29b481e36486d310e55e2dd85389c1532f2eafcdcb203ed500be",
-    "total": 1
+    "total": 2
   },
   "midnight-oled": {
-    "last": 2,
+    "last": 11,
     "sha256": "6687267194fb54806b0dfcfc3c379401f7daf2402106d3cd17f14208bed93dc9",
-    "total": 2
+    "total": 11
   },
   "moss-garden": {
-    "last": 1,
+    "last": 5,
     "sha256": "956801dcc99aab8e56cdaeba3a282291d29704e79b3a7e0087b1da9703427b49",
-    "total": 1
+    "total": 5
   },
   "neon-alley": {
-    "last": 2,
+    "last": 4,
     "sha256": "bef66529d7eee70f42234aa14c8ad44d5017800d137a75fa334057a7c884e56c",
-    "total": 2
+    "total": 4
   },
   "nord": {
-    "last": 3,
+    "last": 5,
     "sha256": "608d4a5c50d2bd1665c010f62765ab8cffb28b0129c4d842d1b0ea925a7ea1b3",
-    "total": 3
+    "total": 5
   },
   "one-dark": {
-    "last": 2,
+    "last": 3,
     "sha256": "b0b35578d9bc3cf6212fcc13cd60744fe794af8769e5a41dc839364a1b5e0fc9",
-    "total": 2
+    "total": 3
   },
   "paper-ink": {
-    "last": 1,
+    "last": 2,
     "sha256": "3c1141ff57aa4695256678df83e43235bb10b843eb2c1196b58b8155572c5357",
-    "total": 1
+    "total": 2
   },
   "pepper-candy": {
-    "last": 1,
+    "last": 3,
     "sha256": "2e72d1e3e6e107b759d121789023002383fc4facb5ffbc5c2aeee93fc19eb6c7",
-    "total": 1
+    "total": 3
   },
   "plum-velvet": {
-    "last": 1,
+    "last": 3,
     "sha256": "7e52d3582a26c47825354386d458a6dcb549bf91e13d2ba2cb150a686aa8bda1",
-    "total": 1
+    "total": 3
   },
   "rose-pine": {
-    "last": 1,
+    "last": 2,
     "sha256": "77ea0ab1e76c09ffe1df1e166fc4c3e32987cd343796e61d29af120fde97ad8b",
-    "total": 1
+    "total": 2
   },
   "solarized-dark": {
-    "last": 1,
+    "last": 3,
     "sha256": "8fbaf551f0d7ae036bf0a54b2984a4b576b4612c039dda8ee11d00eeccb3f896",
-    "total": 1
+    "total": 3
   },
   "solarized-light": {
-    "last": 1,
+    "last": 2,
     "sha256": "4b87dffa9ad2bf614945b2bf9e57cbc1e297b9afbe2039f449884f3fc7d88e46",
-    "total": 1
+    "total": 2
   },
   "tokyo-night": {
-    "last": 2,
+    "last": 4,
     "sha256": "5d4a8310b636256cf4e320165ae20167a3d8574e1970cbae94676a0b55c98efd",
-    "total": 2
+    "total": 4
   }
 }
